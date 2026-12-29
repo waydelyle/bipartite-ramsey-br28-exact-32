@@ -1,0 +1,14 @@
+# Compiled C++ binaries
+verification/clean_audit
+verification/clean_verify
+verification/search
+*.o
+*.out
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+
+# OS files
+.DS_Store

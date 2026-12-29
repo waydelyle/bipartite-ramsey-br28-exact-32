@@ -1,0 +1,22 @@
+{
+  "title": "Exact Determination of the Bipartite Ramsey Number BR(2, 8) = 32 and Unconditional Tighter Bounds on BR(2, 6) through BR(2, 10)",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "description": "Unconditional integer counting certificates, paired-quotient biplane parity exclusions, explicit lower-bound coloring matrices, and standalone C++20 verifiers establishing the exact bipartite Ramsey number BR(2, 8) = 32 (the first new exact off-diagonal value BR(2, t) since BR(2, 5) = 17 in 2016) together with tighter unconditional intervals BR(2, 6) in [18, 22], BR(2, 7) in [25, 26], BR(2, 9) in [34, 38], and BR(2, 10) in [37, 44], plus BR(2, 5) = 17 as a positive control. Includes novel lower-bound witnesses for BR(2, 9) >= 34 and BR(2, 10) >= 37, and self-contained verification code with zero external table dependencies.",
+  "keywords": [
+    "bipartite Ramsey numbers",
+    "BR(2, 8)",
+    "off-diagonal bipartite Ramsey numbers",
+    "Zarankiewicz numbers",
+    "projective plane PG(2, 5)",
+    "biplanes",
+    "extremal combinatorics",
+    "formal verification certificates"
+  ]
+}
